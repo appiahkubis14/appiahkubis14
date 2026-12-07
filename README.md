@@ -8,27 +8,27 @@ I design and build reproducible, physics-informed machine learning frameworks fo
 
 ## 🏗️ Research & System Architecture
 
-My open-source ecosystem is designed as a modular, end-to-end pipeline—from federated data ingestion to rigorous geodetic validation:
+My open-source ecosystem is designed as a modular, end-to-end pipeline from federated data ingestion to rigorous geodetic validation:
 
 `pygeofetch` (Ingestion & Preprocessing) → `pyunwrap` / `ps-gnn` (Algorithmic Core) → `pygeovision` (Orchestration & Deployment)
 
 ### 🔬 Algorithmic Core (Staged Release / Intensive Testing)
 
-- **[ps-gnn](https://github.com/EOCoreINT/ps-gnn)** — DOI: [10.5281/zenodo.22706887](https://zenodo.org/records/22706887)  
+- **[ps-gnn](https://github.com/EOCoreINT/ps-gnn)** , DOI: [10.5281/zenodo.22706887](https://zenodo.org/records/22706887)  
   *Re-engineering Persistent Scatterer (PS) selection.* Reframes point-target identification from heuristic thresholding to spatial node classification via an 8-head **Graph Attention Network (GAT)**. Includes a custom velocity-accuracy audit to ensure training labels align with long-term phase reliability.  
   *Status: Closed Beta | Validation: Simulated stacks & EGMS/GNSS underway.*
 
-- **[pyunwrap-insar](https://github.com/EOCoreINT/pyunwrap)** — DOI: [10.5281/zenodo.22209219](https://zenodo.org/records/22209219)  
+- **[pyunwrap-insar](https://github.com/EOCoreINT/pyunwrap)** , DOI: [10.5281/zenodo.22209219](https://zenodo.org/records/22209219)  
   *Physics-informed phase unwrapping.* Features **AmbiguityNet**, a ResNet-34 U-Net that resolves complex radar phase boundaries by enforcing discrete integer ambiguity matrices $K$ through straight-through estimator rounding layers. Includes a closure-checked "island rescue" integer program that reduced coherent pixel errors from 30.9% to 3.2% in simulation.  
   *Status: Closed Beta | Validation: Beat SNAPHU on hard scenes by 5.6 points (95% CI 4.1–7.2).*
 
 ### ⚙️ Ingestion & Production Pipelines
 
-- **[pygeofetch](https://github.com/EOCoreINT/pygeofetch)** — DOI: [10.5281/zenodo.22087230](https://zenodo.org/records/22087230)  
+- **[pygeofetch](https://github.com/EOCoreINT/pygeofetch)** , DOI: [10.5281/zenodo.22087230](https://zenodo.org/records/22087230)  
   *Federated satellite data access & processing.* A programmatic layer spanning 24+ providers (Copernicus, ASF, NASA) with built-in pre-download burst screening (`PreflightGate`). Features a native, pure-Python, Windows-compatible InSAR processing chain (ESD coregistration, ERA5/IONEX correction, SBAS) with automated baseline and network connectivity checks.  
   *Status: Stable | Public Production | Tested via pytest & GitHub Actions.*
 
-- **[pygeovision](https://github.com/EOCoreINT/pygeovision)** — DOI: [10.5281/zenodo.22258220](https://zenodo.org/records/22258220)  
+- **[pygeovision](https://github.com/EOCoreINT/pygeovision)** , DOI: [10.5281/zenodo.22258220](https://zenodo.org/records/22258220)  
   *End-to-end GeoAI orchestration.* Supports 49+ automated task pipelines, chainable preprocessing, and an audited model registry (Prithvi-EO-2.0, DINOv3, SAM). Adapts optical foundation models for Sentinel-1 VV/VH data and includes a FastAPI inference server with ONNX export for low-latency deployment.  
   *Status: Closed Beta.*
 
