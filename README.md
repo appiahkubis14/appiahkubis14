@@ -38,7 +38,7 @@ My open-source ecosystem is designed as a modular, end-to-end pipeline from fede
 
 I prioritize honest, rigorous evaluation. Documenting where models fail is as critical as reporting peak accuracy.
 
-- **[Mexico City Subsidence Project](https://github.com/EOCoreINT/mexico-subsidence-project)**  
+- **[Mexico City Subsidence Project](https://github.com/EOCoreINT/mexico-city-subsidence-cs)**  
   End-to-end programmatic SBAS time-series analysis over a **502.5 GB / 67-scene Sentinel-1 SLC stack**. Mapped extreme urban subsidence vertical velocities up to **−35.5 cm/year**, in close agreement with published peaks (−39.1 cm/year, Cigna & Tapete, 2021) and local GNSS stations. Prevented 360 GB of redundant downloads via intelligent orbital track pre-filtering.
   
 - **Ongoing Validation Frontiers:**  
